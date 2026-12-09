@@ -41,5 +41,5 @@ npm run serve        # dev server with live reload
 
 - Every page's photos live in their own folder under `assets/images/<page-slug>/`; templates read paths from `data/images.json`. To swap in real job photos, replace the files (keep filenames) or edit the manifest.
 - Photo credits: `assets/images/credits.json`.
-- Contact form posts via formsubmit.co to the address in `business.json`, redirecting to `/thank-you/`.
+- Contact form posts via Web3Forms (access key in `src/_includes/partials/quote-section.njk`), redirecting to `/thank-you/`.
 - Prices appear on the homepage pricing teaser and `/pricing/` — update both when they change.

@@ -8,10 +8,12 @@
     <div class="row g-4 align-items-start">
       <div class="col-lg-7">
         <div class="form-card">
-          <form action="https://formsubmit.co/{{ business.email }}" method="POST">
-            <input type="hidden" name="_subject" value="New Smoke Alarm Enquiry">
-            <input type="hidden" name="_captcha" value="false">
-            <input type="hidden" name="_next" value="{{ business.url }}/thank-you/">
+          <form action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="84be9ef4-a392-4683-aa4e-193319e382bb">
+            <input type="hidden" name="subject" value="New Smoke Alarm Enquiry">
+            <input type="hidden" name="from_name" value="{{ business.name }} Website">
+            <input type="hidden" name="redirect" value="{{ business.url }}/thank-you/">
+            <input type="checkbox" name="botcheck" class="d-none" style="display:none" tabindex="-1" autocomplete="off">
             <div class="row g-3">
               <div class="col-md-6">
                 <label for="name" class="form-label">Full Name *</label>
