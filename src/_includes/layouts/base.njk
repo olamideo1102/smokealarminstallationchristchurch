@@ -91,12 +91,12 @@
   </div>
 </div>
 
-<nav class="navbar navbar-expand-lg main-navbar sticky-top" aria-label="Main navigation">
+<nav class="navbar navbar-expand-xl main-navbar sticky-top" aria-label="Main navigation">
   <div class="container">
     <a class="logo-wrap navbar-brand" href="/" aria-label="{{ business.name }}">
       <div class="logo-icon"><i class="fas fa-bell"></i></div>
       <div class="logo-text">
-        <span class="brand-top">Smoke Alarm <span class="accent">Installation</span></span>
+        <span class="brand-top">Smoke Alarm<br><span class="accent">Installation</span></span>
         <span class="brand-city">Christchurch</span>
       </div>
     </a>
@@ -104,7 +104,7 @@
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="mainNav">
-      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+      <ul class="navbar-nav mx-auto mb-2 mb-xl-0">
         <li class="nav-item"><a class="nav-link{% if page.url == '/' %} active{% endif %}" href="/">Home</a></li>
         <li class="nav-item dropdown">
           <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Services</a>
@@ -117,12 +117,12 @@
         <li class="nav-item"><a class="nav-link{% if page.url == '/how-it-works/' %} active{% endif %}" href="/how-it-works/">How It Works</a></li>
         <li class="nav-item"><a class="nav-link{% if page.url == '/pricing/' %} active{% endif %}" href="/pricing/">Pricing</a></li>
         <li class="nav-item"><a class="nav-link{% if page.url == '/faqs/' %} active{% endif %}" href="/faqs/">FAQs</a></li>
-        <li class="nav-item"><a class="nav-link{% if page.url == '/about/' %} active{% endif %}" href="/about/">About Us</a></li>
+        <li class="nav-item"><a class="nav-link{% if page.url == '/about/' %} active{% endif %}" href="/about/">About</a></li>
         <li class="nav-item"><a class="nav-link{% if page.url == '/service-areas/' %} active{% endif %}" href="/service-areas/">Service Areas</a></li>
         <li class="nav-item"><a class="nav-link{% if page.url == '/contact/' %} active{% endif %}" href="/contact/">Contact</a></li>
       </ul>
       <div class="d-flex align-items-center gap-3">
-        <a href="tel:{{ business.phoneTel }}" class="nav-phone d-none d-xl-flex"><i class="fas fa-phone"></i>{{ business.phoneDisplay }}</a>
+        <a href="tel:{{ business.phoneTel }}" class="nav-phone d-none d-xxl-flex"><i class="fas fa-phone"></i>{{ business.phoneDisplay }}</a>
         <a href="/contact/#quote" class="btn-nav-cta">Book an Install</a>
       </div>
     </div>

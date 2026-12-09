@@ -117,13 +117,15 @@ li { list-style: none; }
 }
 .logo-icon i { color: var(--secondary); font-size: 1.7rem; }
 .logo-text { display: flex; flex-direction: column; justify-content: center; line-height: 1; }
-.brand-top { font-size: 1.08rem; font-weight: 900; color: var(--secondary); letter-spacing: -0.01em; line-height: 1.1; text-transform: uppercase; }
+.brand-top { font-size: 1rem; font-weight: 900; color: var(--secondary); letter-spacing: -0.01em; line-height: 1.1; text-transform: uppercase; }
 .brand-top .accent { color: var(--emergency); }
-.brand-city { font-size: 0.8rem; font-weight: 800; color: var(--primary-dark); letter-spacing: 0.06em; text-transform: uppercase; margin-top: 3px; }
+.brand-city { font-size: 0.8rem; font-weight: 800; color: var(--primary-dark); letter-spacing: 0.06em; text-transform: uppercase; margin-top: 2px; }
 
 .navbar-nav .nav-link { font-weight: 500; color: var(--text) !important; padding: 8px 10px !important; transition: color 0.2s; font-size: 0.87rem; }
 @media (min-width: 1200px) {
-  .navbar-nav .nav-link { padding: 8px 12px !important; font-size: 0.92rem; }
+  .navbar-nav .nav-link { padding: 8px 10px !important; font-size: 0.92rem; white-space: nowrap; }
+  .main-navbar .container { max-width: 1280px; flex-wrap: nowrap; }
+  .main-navbar .navbar-nav { flex-wrap: nowrap; }
 }
 .navbar-nav .nav-link:hover, .navbar-nav .nav-link.active { color: var(--primary) !important; }
 
